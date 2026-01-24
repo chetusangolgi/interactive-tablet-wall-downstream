@@ -30,17 +30,17 @@ export default function TabletScreen() {
   // Buttons as sections of the divided circle - 8 sections for 8 buttons
   // Each section spans 45 degrees (360/8 = 45)
   // Left side (top to bottom): 1, 2, 3, 4
-  // Right side (top to bottom): 5, 6, 7, 8
+  // Right side (bottom to top): 5, 6, 7, 8
   const generateSectionButtons = () => {
     return [
       { id: 1, startAngle: 90, endAngle: 135, labelAngle: 112.5 },   // Top-left
       { id: 2, startAngle: 135, endAngle: 180, labelAngle: 157.5 },  // Left-upper
       { id: 3, startAngle: 180, endAngle: 225, labelAngle: 202.5 },  // Left-lower
       { id: 4, startAngle: 225, endAngle: 270, labelAngle: 247.5 },  // Bottom-left
-      { id: 8, startAngle: 270, endAngle: 315, labelAngle: 292.5 },  // Bottom-right
-      { id: 7, startAngle: 315, endAngle: 360, labelAngle: 337.5 },  // Right-lower
-      { id: 6, startAngle: 0, endAngle: 45, labelAngle: 22.5 },      // Right-upper
-      { id: 5, startAngle: 45, endAngle: 90, labelAngle: 67.5 },     // Top-right
+      { id: 5, startAngle: 270, endAngle: 315, labelAngle: 292.5 },  // Bottom-right
+      { id: 6, startAngle: 315, endAngle: 360, labelAngle: 337.5 },  // Right-lower
+      { id: 7, startAngle: 0, endAngle: 45, labelAngle: 22.5 },      // Right-upper
+      { id: 8, startAngle: 45, endAngle: 90, labelAngle: 67.5 },     // Top-right
     ];
   };
 
